@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wael Mohamed — Software Tester | Junior QA Engineer</title>
+    <meta
+      name="description"
+      content="Portfolio of Wael Mohamed Mahmoud Abdellatif, Junior Software Tester and QA Engineer based in Cairo, Egypt. Manual testing, API testing with Postman, Jira defect lifecycle, and Selenium WebDriver basics."
+    />
+    <meta property="og:title" content="Wael Mohamed — Software Tester | Junior QA Engineer" />
+    <meta
+      property="og:description"
+      content="Junior Software Tester & QA Engineer targeting roles in Egypt or the Gulf. 2025 Computer Engineering graduate with hands-on Software Testing Diploma training."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('wael-portfolio-theme');
+          if (saved === 'dark') {
+            document.documentElement.classList.add('dark');
+          } else if (saved === 'light') {
+            document.documentElement.classList.remove('dark');
+          } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-slate-50 text-slate-900 dark:bg-[#0B1120] dark:text-slate-100 antialiased selection:bg-cyan-100 selection:text-slate-900 dark:selection:bg-cyan-900/60 dark:selection:text-cyan-50">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
